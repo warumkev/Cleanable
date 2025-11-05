@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 513.24 515.41">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="_1_Layer" data-name="1 – Layer">
+    <path class="cls-1" d="M512.5,129.84c-8.67,70.43-256,76.89-256,128,0,51.12,247.37,57.64,256,128,6.6,53.83-127.07,140.91-256,127.73C141.11,501.77.87,406.75.5,258.37.13,109.6,140.65,13.7,256.5,1.84c128.94-13.2,262.64,74.09,256,128Z"/>
+  </g>
+</svg>

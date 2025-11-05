@@ -1,0 +1,23 @@
+/* English Localization */
+"tab.gallery" = "Gallery";
+
+"gallery.loading" = "Loading images...";
+"gallery.accessDenied" = "Gallery access is required to display images.";
+"gallery.noImages" = "No images to display";
+"gallery.keep" = "KEEP";
+"gallery.delete" = "DELETE";
+"gallery.completed" = "Congratulations! You've cleaned your gallery.";
+
+"tab.settings" = "Settings";
+"settings.title" = "Settings";
+"settings.appearance" = "Appearance";
+"settings.appearance.light" = "Light";
+"settings.appearance.dark" = "Dark";
+"settings.appearance.system" = "System";
+"settings.about" = "About";
+"settings.version" = "Version";
+"settings.privacy" = "Privacy Policy";
+"settings.contact" = "Contact Me";
+"settings.section.general" = "General";
+"settings.deletionThreshold" = "Deletion Threshold";
+"settings.deletionThreshold.value" = "Current Threshold";
