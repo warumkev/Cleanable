@@ -40,11 +40,11 @@ struct GalleryView: View {
                     Image(systemName: "checkmark.circle")
                         .resizable()
                         .scaledToFit()
-                        .frame(width: 100, height: 100)
-                        .foregroundColor(.green)
+                        .frame(width: 50, height: 50)
+                        .foregroundColor(.orange)
 
                     Text(LocalizedStringKey("gallery.completed"))
-                        .font(.title)
+                        .font(.subheadline)
                         .fontWeight(.bold)
                         .multilineTextAlignment(.center)
                         .foregroundColor(.gray)
@@ -70,13 +70,13 @@ struct GalleryView: View {
 
                         ZStack {
                             if dragOffset.width > 0 {
-                                Text("KEEP")
+                                Text(LocalizedStringKey("gallery.keep"))
                                     .font(.largeTitle)
                                     .fontWeight(.bold)
                                     .foregroundColor(.green)
                                     .opacity(Double(min(dragOffset.width / 100, 1)))
                             } else if dragOffset.width < 0 {
-                                Text("DELETE")
+                                Text(LocalizedStringKey("gallery.delete"))
                                     .font(.largeTitle)
                                     .fontWeight(.bold)
                                     .foregroundColor(.red)
